@@ -1,0 +1,12 @@
+Figurengespräche: 6 Rollen, begrenzter Kontext, fehlgeschlagene Antworten, Journalschutz und Moderation geprüft.
+Spracheingabe: Entwurf, kein Doppeltext, Stoppen und kein automatischer Versand geprüft.
+Verbindliche Identitäten: alle 6 Profile, Boris, Ehe, Meisers Tochter, Lauterbach und alte widersprüchliche KI-Antworten geprüft.
+Freie lokale Generierung: separate Prüfung, Korrektur, blockierte Widersprüche aller sechs Figuren, keine Bausteine, geschützter Verlauf und Abbruch geprüft.
+Sprachqualität: Originalbeispiel korrigiert, Flugabbruch nicht als Abschuss akzeptiert, überarbeiteter Text erneut auf Fakten geprüft.
+Textgebundene Prüfung: alte Fehlantworten zurückgewiesen, freie korrekte Paraphrasen zugelassen, drei Prüfkriterien und echte Belegzitate verlangt.
+Gespeicherte Änderungen: Textbelege, manuelle Chattexte, Notizen, Diskussionsnotizen, Prüfhäkchen und Zusatzdaten bleiben beim Laden vollständig erhalten.
+Sprachkorrektur: Änderungen an Sprecherbezügen, Zahlen, Namen und Verneinungen werden verworfen; der freie Originalentwurf durchläuft danach alle Prüfungen.
+Nachfragen: frühere Schülerfragen bleiben nach Fehlern im Kontext; ungeprüfte Antworten bleiben ausgeschlossen. Zusammengesetzte Fragen erhalten zwei frei generierte Antwortteile.
+Separate Fragenprüfung: nur tatsächliche Frageteile statt vollständiger Quellenkatalog; Fakten- und Sprachveto bleiben verbindlich.
+Biografische Teilfragen und Querbezüge: Tochteralter, Dienstgrad, Publikumsentscheidung und Kochs Rang bleiben auch im Prüfer verfügbar; Notwehrbehauptungen werden unabhängig verworfen.
+Prüfungsfehler: ungültige Zitate werden am selben Entwurf erneut geprüft; Vollständigkeit kann nicht als Sachfehler ausgegeben werden. Personenbezüge bleiben auch nach einer Tochter-Erklärung stabil.

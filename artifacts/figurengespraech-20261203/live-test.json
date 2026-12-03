@@ -1,0 +1,24 @@
+{
+  "url": "https://patrickfischerksa.github.io/terror-lernumgebung/figurengespraech/?v=20261203-browser1",
+  "browser": "158.0.8127.89",
+  "answers": [
+    {
+      "figure": "biegler",
+      "question": "Was ist Ihr wichtigstes Argument für einen Freispruch?",
+      "answer": "KI-Rollenspiel · Rechtsanwalt Biegler\nMein wichtigstes Argument ist, dass Koch durch das kleinere Übel 70.000 Menschen retten wollte. Dies ist mein Verteidigungsargument für einen Freispruch.",
+      "ms": 6325,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    },
+    {
+      "figure": "nelson",
+      "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Menschen retten wollte?",
+      "answer": "KI-Rollenspiel · Staatsanwältin Nelson\nIch erlaube die Tötung unschuldiger Menschen nicht. Jeder Mensch besitzt die gleiche Würde und ein Recht auf Leben. Die Menschen im Stadion mussten geschützt werden, weshalb das Stadion geräumt werden hätte müssen.",
+      "ms": 6991,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    }
+  ],
+  "sourceAnswer": "Textbefund · ohne KI · Lars Koch\nKoch begründet den Abschuss mit der Absicht, die 70 000 Menschen im Stadion zu retten. Dabei tötete er die 164 Menschen im Flugzeug. Er traf die Entscheidung selbst; es lag kein Abschussbefehl vor. Ob seine Begründung die Tat rechtfertigt oder entschuldigt, ist Gegenstand des Prozesses.\n\nFundstelle: Einlassung und Befragung Kochs, PDF-Seiten 43–64 der Arbeitsausgabe",
+  "loadMs": 67769,
+  "readiness": "Kurzer Antworttest bestanden. Ihr könnt jetzt fragen. Die Antworten bleiben KI-Deutungen und müssen am Text geprüft werden.",
+  "passed": true
+}

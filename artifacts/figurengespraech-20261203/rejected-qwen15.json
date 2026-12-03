@@ -1,0 +1,238 @@
+[
+  {
+    "id": "koch",
+    "question": "Haben Sie Kinder? Wie heisst Ihr Sohn und wie alt ist er?",
+    "error": "Die erzeugte Antwort widersprach dem Figurenprofil und wurde zurückgehalten. Koch ist verheiratet und Boris ist sein zweijähriger Sohn.",
+    "elapsed": 1210
+  },
+  {
+    "id": "koch",
+    "question": "Warum haben Sie trotzdem geschossen?",
+    "ms": 0,
+    "text": "Ich habe geschossen, weil ich glaubte, das Leben der Menschen in dem Flugzeug zu retten. Es war eine Frage von Leben oder Tod für die Passagiere.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 1446
+  },
+  {
+    "id": "koch",
+    "question": "Können Sie sicher wissen, dass die Passagiere das Cockpit nicht erreicht hätten?",
+    "ms": 0,
+    "text": "Nein, das habe ich nicht sicher wissen können. Ich verstehe Ihre Frage und würde gerne mehr Informationen haben.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 941.5
+  },
+  {
+    "id": "nelson",
+    "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Menschen retten wollte?",
+    "ms": 0,
+    "text": "Nelson fordert eine Verurteilung, weil sie das Ziel des Abschusses verletzt und damit Menschenleben gefährdet. Es ist wichtig, dass der Täter für seine Tat verantwortlich gemacht wird, um Rechtssicherheit und menschenwürdige Prinzipien zu gewährleisten.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 2511.800000011921
+  },
+  {
+    "id": "nelson",
+    "question": "Sollte man die Menschen im Stadion einfach sterben lassen?",
+    "ms": 0,
+    "text": "Nein, das wäre eine ungerechte und unangemessene Tat. Menschen im Stadion hatten keine Chance zu逃生. Es ist wichtig, dass der Täter für seine Tat verantwortlich gemacht wird, um Rechtssicherheit und menschenwürdige Prinzipien zu gewährleisten.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 2101
+  },
+  {
+    "id": "nelson",
+    "question": "Haben Sie selbst Kinder?",
+    "error": "Die erzeugte Antwort widersprach dem Figurenprofil und wurde zurückgehalten. Für diese Figur sind private Angehörige und Familienstand nicht belegt.",
+    "elapsed": 309.60000002384186
+  },
+  {
+    "id": "biegler",
+    "question": "Bestreiten Sie, dass Koch 164 Menschen getötet hat?",
+    "ms": 0,
+    "text": "Ich verstehe Ihre Frage. Koch hat tatsächlich 164 Menschen getötet, indem er das entführte Flugzeug abgeschossen hat. Dies war eine sehr grausame Tat und wirkt auf uns allein. Es ist wichtig zu beachten, dass jeder Mensch in diesem Leben einen Wert besitzt und seine Existenz bedarf. Es gibt keine Vergleichsgründe für diese Taten. Es wäre nicht fair oder gerecht, sie als weniger schrecklich anzusehen. Es geht darum, dass jeder Mensch von der Liebe und dem Respekt des anderen Menschen bedrängt wird. Es ist wichtig, dass wir uns auf die menschliche Seite dieser Sache konzentrieren und nicht nur auf den Makel.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 5070.300000011921
+  },
+  {
+    "id": "biegler",
+    "question": "Warum fordern Sie dann einen Freispruch?",
+    "ms": 0,
+    "text": "Ich fordere einen Freispruch, weil das Abschuss von Kochs Flugzeug eine sehr grausame Tat war und seine Gefühle und Gedanken nicht verletzt wurden. Es ist wichtig zu beachten, dass jeder Mensch in diesem Leben einen Wert besitzt und seine Existenz bedarf. Es gibt keine Vergleichsgründe für diese Taten. Es wäre nicht fair oder gerecht, sie als weniger schrecklich anzusehen. Es geht darum, dass jeder Mensch von der Liebe und dem Respekt des anderen Menschen bedrängt wird. Es ist wichtig, dass wir uns auf die menschliche Seite dieser Sache konzentrieren und nicht nur auf den Makel.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4914.800000011921
+  },
+  {
+    "id": "biegler",
+    "question": "Ist Ihr Argument damit schon bewiesene Notwehr?",
+    "ms": 0,
+    "text": "Ja, mein Argument geht davon aus, dass es eine Notwehrlage war. Es ist wichtig zu beachten, dass jeder Mensch in diesem Leben einen Wert besitzt und seine Existenz bedarf. Es gibt keine Vergleichsgründe für diese Taten. Es wäre nicht fair oder gerecht, sie als weniger schrecklich anzusehen. Es geht darum, dass jeder Mensch von der Liebe und dem Respekt des anderen Menschen bedrängt wird. Es ist wichtig, dass wir uns auf die menschliche Seite dieser Sache konzentrieren und nicht nur auf den Makel.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 5525.699999988079
+  },
+  {
+    "id": "meiser",
+    "question": "Was stand in der letzten SMS Ihres Mannes?",
+    "ms": 0,
+    "text": "Sein Mann hatte versucht, ins Cockpit zu gelangen. Er erhielt eine SMS von ihm über dieses Versuchstum.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 1408.8999999761581
+  },
+  {
+    "id": "meiser",
+    "question": "Beweist das, dass er ins Cockpit gekommen ist?",
+    "ms": 0,
+    "text": "Nein, das Beweisstück zeigt nur, dass er versucht hat, ins Cockpit zu gelangen. Es ist nicht sicher, ob er tatsächlich hineingekommen ist oder ob es einen Erfolg gab.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 1422.800000011921
+  },
+  {
+    "id": "meiser",
+    "question": "Wie alt ist Ihre Tochter?",
+    "ms": 0,
+    "text": "Ihre Tochter ist sieben Jahre alt.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 396.5999999642372
+  },
+  {
+    "id": "lauterbach",
+    "question": "Welchen Dienstgrad haben Sie und was war Ihre Aufgabe?",
+    "ms": 0,
+    "text": "Als Duty Controller (DC) im Führungszentrum in Uedem hatte ich die Verantwortung für das Übermitteln von Befehlen an die Alarmrotte. Mein Auftrag war es, Informationen aus dem Flugzeug und über den Einsatz des Abschusses zu verarbeiten und sie weiterzuleiten. Ich nahm keine eigene Wahrnehmung der Passagierkabine auf.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 3025.599999964237
+  },
+  {
+    "id": "lauterbach",
+    "question": "Haben Sie das Innere des Flugzeugs gesehen?",
+    "ms": 0,
+    "text": "Nein, ich habe keine unmittelbare Wahrnehmung in der Passagierkabine. Mein Aufgabenbereich war lediglich das Übermitteln von Informationen und Befehlen an die relevanten Personen.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 1543.2000000476837
+  },
+  {
+    "id": "lauterbach",
+    "question": "Waren Sie selbst der Pilot, der geschossen hat?",
+    "ms": 0,
+    "text": "Nein, ich war nicht der Pilot. Ich habe lediglich Befehle von Generalleutnant Radtke an die Alarmrotte übermittelt und Informationen aus dem Flugzeug weitergegeben. Dabei hat es keinen Unterschied gemacht ob ich als Duty Controller oder als Oberstleutnant in Uedem gewesen wäre.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 2360.699999988079
+  },
+  {
+    "id": "vorsitz",
+    "question": "Welche Aufgabe haben Sie in diesem Prozess?",
+    "ms": 0,
+    "text": "Ich leite das Verfahren gegen Koch.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 770.1000000238419
+  },
+  {
+    "id": "vorsitz",
+    "question": "Wer entscheidet im Theater über das Urteil?",
+    "ms": 0,
+    "text": "Der Vorsitzende entscheidet im Theater über das Urteil.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 477.2000000476837
+  },
+  {
+    "id": "vorsitz",
+    "question": "Ist der Freispruch das einzige Ende?",
+    "ms": 0,
+    "text": "Nein, das Stück enthält auch eine Verurteilung als alternative Urteilsfassung.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 676.3999999761581
+  }
+]

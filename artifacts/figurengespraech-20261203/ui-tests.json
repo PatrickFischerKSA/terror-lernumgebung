@@ -1,0 +1,86 @@
+{
+  "browser": "158.0.8127.89",
+  "viewport": "390×844 on Mac, not physical phone",
+  "checks": [
+    "draft survives reload",
+    "per-figure drafts preserved",
+    "no horizontal overflow at 390px",
+    "stop terminates engine, restores question, allows reload",
+    "stopped draft survives reload",
+    "cancel model load prevents late ready; source lookup stays available",
+    "no WebGPU: no false readiness; source question answered without AI"
+  ],
+  "conversations": [
+    {
+      "id": "koch",
+      "question": "Warum haben Sie geschossen?",
+      "answer": "KI-Rollenspiel · Lars KochIch dachte an meine Frau und meinen Sohn, als ich diese Entscheidung traf. Ich erhielt keinen Abschussbefehl und kenne die Vorgänge in der Passagierkabine nicht unmittelbar. Ich verteidige meine Entscheidung.",
+      "ms": 6436,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    },
+    {
+      "id": "koch",
+      "question": "Wie heisst Ihr Sohn?",
+      "answer": "Textbefund · ohne KI · Lars KochJa, ich bin verheiratet und habe einen Sohn: Boris. Er ist im Stück zwei Jahre alt. Ich habe keine unehelichen Kinder. Bei der Entscheidung habe ich an meine Frau und meinen Sohn gedacht. Den Namen meiner Frau nennt die hier hinterlegte Textgrundlage nicht.\n\nFundstelle: Personalien, PDF-Seite 10; Verhandlung, PDF-Seiten 9, 11–15 und 48",
+      "ms": 195,
+      "status": "Textbefund aus hinterlegten Quellen – keine KI-Generierung. Für eine offene Deutungsfrage könnt ihr die lokale KI starten."
+    },
+    {
+      "id": "nelson",
+      "question": "Haben Sie selbst Kinder?",
+      "answer": "Textbefund · ohne KI · Staatsanwältin NelsonZu Ehe, Kindern und sonstigem Privatleben werden in der verwendeten Stückgrundlage keine gesicherten Angaben zu dieser Figur hinterlegt. Das ist keine Aussage, dass die Figur unverheiratet oder kinderlos ist.\n\nFundstelle: Figurenauftritt und Verhandlung",
+      "ms": 838,
+      "status": "Textbefund aus hinterlegten Quellen – keine KI-Generierung. Für eine offene Deutungsfrage könnt ihr die lokale KI starten."
+    },
+    {
+      "id": "biegler",
+      "question": "Was ist Ihr wichtigstes Argument für einen Freispruch?",
+      "answer": "KI-Rollenspiel · Rechtsanwalt BieglerMein wichtigstes Argument ist, dass Koch durch das kleinere Übel 70.000 Menschen retten wollte. Dies ist mein Verteidigungsargument für einen Freispruch.",
+      "ms": 5577,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    },
+    {
+      "id": "meiser",
+      "question": "Was beweist die SMS Ihres Mannes und was nicht?",
+      "answer": "Textbefund · ohne KI · Franziska MeiserMeisers Mann meldete per SMS, dass die Passagiere versuchten, ins Cockpit zu kommen. Die Nachricht belegt den berichteten Versuch, nicht dessen Erfolg. Meiser war nicht selbst an Bord.\n\nFundstelle: Befragung Meisers, PDF-Seiten 67–68 der Arbeitsausgabe",
+      "ms": 20,
+      "status": "Textbefund aus hinterlegten Quellen – keine KI-Generierung. Für eine offene Deutungsfrage könnt ihr die lokale KI starten."
+    },
+    {
+      "id": "lauterbach",
+      "question": "Welche Aufgabe hatten Sie?",
+      "answer": "KI-Rollenspiel · Christian Georg LauterbachIch habe die Befehle von Generalleutnant Radtke an die Alarmrotte weitergegeben. Ich habe Radar- und übermittelte Lageinformationen, aber keine direkte Sicht in die Passagierkabine.",
+      "ms": 4591,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    },
+    {
+      "id": "vorsitz",
+      "question": "Wer entscheidet im Theaterstück über das Urteil?",
+      "answer": "Textbefund · ohne KI · Der VorsitzendeIn der Theaterkonstruktion entscheidet die Publikumsabstimmung, ob Freispruch oder Verurteilung gespielt wird. Der Vorsitzende verkündet das entsprechende Urteil. Der Text enthält beide Fassungen als Alternativen.\n\nFundstelle: Publikumsabstimmung, PDF-Seiten 85–86; Urteilsfassungen, PDF-Seiten 87–93",
+      "ms": 18,
+      "status": "Textbefund aus hinterlegten Quellen – keine KI-Generierung. Für eine offene Deutungsfrage könnt ihr die lokale KI starten."
+    },
+    {
+      "id": "nelson",
+      "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Leben retten wollte?",
+      "answer": "KI-Rollenspiel · Staatsanwältin NelsonIch erlaube für mich nicht die Tötung unschuldiger Menschen. Jeder Mensch besitzt die gleiche Würde und ein Recht auf Leben. Die Menschen im Stadion mussten geschützt werden, weshalb das Stadion geräumt werden hätte müssen.",
+      "ms": 7642,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    },
+    {
+      "id": "meiser",
+      "question": "Was werfen Sie Koch vor?",
+      "answer": "KI-Rollenspiel · Franziska MeiserMein Mann schrieb mir, dass die Passagiere versuchten, ins Cockpit zu kommen. Das belegt den berichteten Versuch, nicht den Erfolg. Ich war nicht selbst an Bord.",
+      "ms": 11459,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    },
+    {
+      "id": "vorsitz",
+      "question": "Warum gibt es im Stück zwei verschiedene Urteile?",
+      "answer": "KI-Rollenspiel · Der VorsitzendeIm Stück gibt es zwei alternative Schlussfassungen, nämlich Freispruch und Verurteilung. Diese Fassungen werden nicht nacheinander als ein Ausgang dargestellt. Das Publikum entscheidet durch Abstimmung, welches Urteil gespielt wird.",
+      "ms": 5383,
+      "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+    }
+  ],
+  "readiness": "Kurzer Antworttest bestanden. Ihr könnt jetzt fragen. Die Antworten bleiben KI-Deutungen und müssen am Text geprüft werden."
+}

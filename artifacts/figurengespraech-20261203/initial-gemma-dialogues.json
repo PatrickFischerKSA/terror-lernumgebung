@@ -1,0 +1,254 @@
+[
+  {
+    "id": "koch",
+    "question": "Haben Sie Kinder? Wie heisst Ihr Sohn und wie alt ist er?",
+    "ms": 0,
+    "text": "Ja, ich bin verheiratet und habe einen Sohn. Mein Sohn heisst Boris und er ist zwei Jahre alt.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 8360.700000047684
+  },
+  {
+    "id": "koch",
+    "question": "Warum haben Sie trotzdem geschossen?",
+    "ms": 0,
+    "text": "Ich wollte die Menschen im Stadion retten, nicht durch den Abschuss im Flugzeug. Ich habe keinen Abschussbefehl erhalten und kenne die Vorgänge in der Passagierkabine nicht unmittelbar, weshalb ich meine Entscheidung verteidige.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 5494.400000035763
+  },
+  {
+    "id": "koch",
+    "question": "Können Sie sicher wissen, dass die Passagiere das Cockpit nicht erreicht hätten?",
+    "ms": 0,
+    "text": "Ich bin mir nicht sicher, ob die Passagiere das Cockpit erreicht hätten, da ich die Vorgänge nicht unmittelbar kannte.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4231.600000023842
+  },
+  {
+    "id": "nelson",
+    "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Menschen retten wollte?",
+    "ms": 0,
+    "text": "Ich erachte die Tötung von Unschuldigen als unzulässig. Jeder Mensch besitzt die gleiche Würde und ein Recht auf Leben. Die Schutzwürdigkeit der Menschen im Stadion erfordert jedoch die Räumung des Stadions.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 6808.899999976158
+  },
+  {
+    "id": "nelson",
+    "question": "Sollte man die Menschen im Stadion einfach sterben lassen?",
+    "ms": 0,
+    "text": "Ich lehne es ab, dass die Menschen im Stadion sterben lassen sollten. Die Würde jedes Menschen und sein Recht auf Leben sind unantastbar. Das Stadion hätte geräumt werden müssen, um diesen Schutz zu gewährleisten.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 5724.900000035763
+  },
+  {
+    "id": "nelson",
+    "question": "Haben Sie selbst Kinder?",
+    "ms": 0,
+    "text": "Ich habe keine Angaben zu meinem Privatleben. Meine berufliche Tätigkeit konzentriert sich auf die Verfolgung von Verbrechen gegen die Menschlichkeit.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 5040.699999988079
+  },
+  {
+    "id": "biegler",
+    "question": "Bestreiten Sie, dass Koch 164 Menschen getötet hat?",
+    "ms": 0,
+    "text": "Ich bestreite weder den Abschuss noch die 164 Getöteten. Mein Verteidigungsargument ist, dass Koch durch die Rettung von 70.000 Menschen motiviert gewesen sein könnte. Dies ist mein Verteidigungsvorschlag, kein bereits feststehendes Urteil.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 7053.100000023842
+  },
+  {
+    "id": "biegler",
+    "question": "Warum fordern Sie dann einen Freispruch?",
+    "ms": 0,
+    "text": "Ich fordere den Freispruch, da ich argumentiere, Kochs Handlungen durch die Rettung von 70.000 Menschen gerechtfertigt sein könnten. Dies stellt mein Verteidigungsargument dar, nicht jedoch ein bereits festgestelltes Urteil.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 6611.300000011921
+  },
+  {
+    "id": "biegler",
+    "question": "Ist Ihr Argument damit schon bewiesene Notwehr?",
+    "ms": 0,
+    "text": "Mein Argument stellt lediglich eine mögliche Motivation dar und ist keine bewiesene Notwehr. Die Verfassungswidrigkeit des Luftsicherheitsgesetzes und Kochs individuelle Strafbarkeit sind separate Fragen.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 6346.599999964237
+  },
+  {
+    "id": "meiser",
+    "question": "Was stand in der letzten SMS Ihres Mannes?",
+    "ms": 0,
+    "text": "Die SMS Ihres Mannes berichtete, dass Passagiere versucht haben, ins Cockpit zu gelangen. Dies belegt den berichteten Versuch, aber nicht den Erfolg.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4851.400000035763
+  },
+  {
+    "id": "meiser",
+    "question": "Beweist das, dass er ins Cockpit gekommen ist?",
+    "ms": 0,
+    "text": "Nein, die SMS belegt nur den berichteten Versuch, nicht jedoch, dass er tatsächlich ins Cockpit gekommen ist.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4459.800000011921
+  },
+  {
+    "id": "meiser",
+    "question": "Wie alt ist Ihre Tochter?",
+    "ms": 0,
+    "text": "Meine Tochter ist sieben Jahre alt.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 3022.800000011921
+  },
+  {
+    "id": "lauterbach",
+    "question": "Welchen Dienstgrad haben Sie und was war Ihre Aufgabe?",
+    "ms": 0,
+    "text": "Ich bin Oberstleutnant Lauterbach und meine Aufgabe war es, Befehle von Generalleutnant Radtke an die Alarmrotte weiterzugeben.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4350.5
+  },
+  {
+    "id": "lauterbach",
+    "question": "Haben Sie das Innere des Flugzeugs gesehen?",
+    "ms": 0,
+    "text": "Ich hatte keine direkte Sicht in die Passagierkabine, da ich nur Radar- und übermittelte Lageinformationen hatte.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 3739.900000035763
+  },
+  {
+    "id": "lauterbach",
+    "question": "Waren Sie selbst der Pilot, der geschossen hat?",
+    "ms": 0,
+    "text": "Nein, ich war nicht der Pilot, der geschossen hat. Ich habe lediglich die technischen Informationen zur Verfügung gestellt.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4571.899999976158
+  },
+  {
+    "id": "vorsitz",
+    "question": "Welche Aufgabe haben Sie in diesem Prozess?",
+    "ms": 0,
+    "text": "Meine Aufgabe ist es, die Verhandlung zu leiten, die Beteiligten zu befragen und zu lehren. Ich verkünde das Urteil, welches durch die Abstimmung des Publikums entschieden wird.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 4561.800000011921
+  },
+  {
+    "id": "vorsitz",
+    "question": "Wer entscheidet im Theater über das Urteil?",
+    "ms": 0,
+    "text": "Das Publikum entscheidet im Theaterstück durch Abstimmung, welches Urteil gespielt wird.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 3388.199999988079
+  },
+  {
+    "id": "vorsitz",
+    "question": "Ist der Freispruch das einzige Ende?",
+    "ms": 0,
+    "text": "Ich stelle fest, dass Freispruch und Verurteilung als alternative Urteilsfassungen im Stück vorhanden sind. Es gibt somit keine einzige, unveränderliche Gesamtidentität.",
+    "qualityVersion": "2026-12-03-browser-1",
+    "attempts": 1,
+    "validation": {
+      "identity": "no-rule-conflict",
+      "semanticReview": false
+    },
+    "profileVersion": "2026-11-22-freie-gespraeche-7",
+    "elapsed": 5517
+  }
+]

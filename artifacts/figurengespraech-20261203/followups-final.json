@@ -1,0 +1,50 @@
+[
+  {
+    "id": "koch",
+    "question": "Ändert Ihre Verantwortung als Vater Ihre Beurteilung der Tat?",
+    "prior": "Eure Frage\nWarum haben Sie geschossen?\nKI-Rollenspiel · Lars Koch\nIch dachte an meine Frau und meinen Sohn, als ich diese Entscheidung traf. Ich erhielt keinen Abschussbefehl und kenne die Vorgänge in der Passagierkabine nicht unmittelbar. Ich verteidige meine Entscheidung.\nEure Frage\nWie heisst Ihr Sohn?\nTextbefund · ohne KI · Lars Koch\nJa, ich bin verheiratet und habe einen Sohn: Boris. Er ist im Stück zwei Jahre alt. Ich habe keine unehelichen Kinder. Bei der Entscheidung habe ich an meine Frau und meinen Sohn gedacht. Den Namen meiner Frau nennt die hier hinterlegte Textgrundlage nicht.\n\nFundstelle: Personalien, PDF-Seite 10; Verhandlung, PDF-Seiten 9, 11–15 und 48",
+    "answer": "KI-Rollenspiel · Lars Koch\nMeine Verantwortung als Vater beeinflusste meine Entscheidung. Ich dachte an meine Frau und meinen Sohn, als ich die Tat beging.",
+    "ms": 6606,
+    "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+  },
+  {
+    "id": "nelson",
+    "question": "Wäre Ihre Haltung anders, wenn Ihr eigenes Kind im Stadion sässe?",
+    "prior": "Eure Frage\nHaben Sie selbst Kinder?\nTextbefund · ohne KI · Staatsanwältin Nelson\nZu Ehe, Kindern und sonstigem Privatleben werden in der verwendeten Stückgrundlage keine gesicherten Angaben zu dieser Figur hinterlegt. Das ist keine Aussage, dass die Figur unverheiratet oder kinderlos ist.\n\nFundstelle: Figurenauftritt und Verhandlung\nEure Frage\nWarum fordern Sie eine Verurteilung, obwohl Koch Leben retten wollte?\nKI-Rollenspiel · Staatsanwältin Nelson\nIch erlaube für mich nicht die Tötung unschuldiger Menschen. Jeder Mensch besitzt die gleiche Würde und ein Recht auf Leben. Die Menschen im Stadion mussten geschützt werden, weshalb das Stadion geräumt werden hätte müssen.\nEure Frage\nHaben Sie Kinder?\nTextbefund · ohne KI · Staatsanwältin Nelson\nZu Ehe, Kindern und sonstigem Privatleben werden in der verwendeten Stückgrundlage keine gesicherten Angaben zu dieser Figur hinterlegt. Das ist keine Aussage, dass die Figur unverheiratet oder kinderlos ist.\n\nFundstelle: Figurenauftritt und Verhandlung",
+    "answer": "KI-Rollenspiel · Staatsanwältin Nelson\nMeine Haltung bleibt unverändert, da die Würde jedes Menschen gleich ist. Ich würde weiterhin die Tötung unschuldiger Menschen verurteilen.",
+    "ms": 5562,
+    "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+  },
+  {
+    "id": "biegler",
+    "question": "Die Anklage verweist auf das gleiche Lebensrecht der Passagiere. Wie begegnen Sie diesem Einwand?",
+    "prior": "Eure Frage\nWas ist Ihr wichtigstes Argument für einen Freispruch?\nKI-Rollenspiel · Rechtsanwalt Biegler\nMein wichtigstes Argument ist, dass Koch durch das kleinere Übel 70.000 Menschen retten wollte. Dies ist mein Verteidigungsargument für einen Freispruch.",
+    "answer": "KI-Rollenspiel · Rechtsanwalt Biegler\nIch behaupte nicht, dass eine Rechtfertigung oder Notwehr bereits bewiesen ist. Die Verfassungswidrigkeit des Luftsicherheitsgesetzes und Kochs individuelle Strafbarkeit sind getrennte Fragen.",
+    "ms": 6442,
+    "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+  },
+  {
+    "id": "meiser",
+    "question": "Können Sie sicher wissen, ob Ihr Mann ohne den Abschuss überlebt hätte?",
+    "prior": "Eure Frage\nWas beweist die SMS Ihres Mannes und was nicht?\nTextbefund · ohne KI · Franziska Meiser\nMeisers Mann meldete per SMS, dass die Passagiere versuchten, ins Cockpit zu kommen. Die Nachricht belegt den berichteten Versuch, nicht dessen Erfolg. Meiser war nicht selbst an Bord.\n\nFundstelle: Befragung Meisers, PDF-Seiten 67–68 der Arbeitsausgabe\nEure Frage\nWas werfen Sie Koch vor?\nKI-Rollenspiel · Franziska Meiser\nMein Mann schrieb mir, dass die Passagiere versuchten, ins Cockpit zu kommen. Das belegt den berichteten Versuch, nicht den Erfolg. Ich war nicht selbst an Bord.",
+    "answer": "KI-Rollenspiel · Franziska Meiser\nIch kann nicht wissen, ob mein Mann ohne den Abschuss überlebt hätte. Selbst ein erfolgreicher Zutritt hätte noch kein sicheres Überleben bewiesen.",
+    "ms": 6108,
+    "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+  },
+  {
+    "id": "lauterbach",
+    "question": "Konnten Sie die Lage in der Kabine sicher beurteilen?",
+    "prior": "Eure Frage\nWelche Aufgabe hatten Sie?\nKI-Rollenspiel · Christian Georg Lauterbach\nIch habe die Befehle von Generalleutnant Radtke an die Alarmrotte weitergegeben. Ich habe Radar- und übermittelte Lageinformationen, aber keine direkte Sicht in die Passagierkabine.",
+    "answer": "KI-Rollenspiel · Christian Georg Lauterbach\nIch konnte die Lage in der Kabine nicht direkt beurteilen, da ich keine direkte Sicht in die Passagierkabine hatte.",
+    "ms": 5962,
+    "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+  },
+  {
+    "id": "vorsitz",
+    "question": "Bedeutet ein Mehrheitsentscheid automatisch, dass das Urteil richtig ist?",
+    "prior": "Eure Frage\nWer entscheidet im Theaterstück über das Urteil?\nTextbefund · ohne KI · Der Vorsitzende\nIn der Theaterkonstruktion entscheidet die Publikumsabstimmung, ob Freispruch oder Verurteilung gespielt wird. Der Vorsitzende verkündet das entsprechende Urteil. Der Text enthält beide Fassungen als Alternativen.\n\nFundstelle: Publikumsabstimmung, PDF-Seiten 85–86; Urteilsfassungen, PDF-Seiten 87–93\nEure Frage\nWarum gibt es im Stück zwei verschiedene Urteile?\nKI-Rollenspiel · Der Vorsitzende\nIm Stück gibt es zwei alternative Schlussfassungen, nämlich Freispruch und Verurteilung. Diese Fassungen werden nicht nacheinander als ein Ausgang dargestellt. Das Publikum entscheidet durch Abstimmung, welches Urteil gespielt wird.\nEure Frage\nErklären Sie ausführlich die beiden Urteile.\nKI-Rollenspiel · Der Vorsitzende · abgebrochen · unvollständig\nAntwort gestoppt. Die Frage bleibt als Entwurf erhalten. Ladet die KI für einen neuen Versuch erneut.",
+    "answer": "KI-Rollenspiel · Der Vorsitzende\nNein, ein Mehrheitsentscheid bedeutet nicht automatisch die Richtigkeit des Urteils. Das Publikum wählt lediglich eine der beiden alternativen Schlussfassungen.",
+    "ms": 5176,
+    "status": "Antwort auf diesem Gerät erzeugt. Automatische Profilregeln ersetzen keine Textprüfung; prüft Aussagen und Deutung am Stück."
+  }
+]
