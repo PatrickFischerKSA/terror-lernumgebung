@@ -26,8 +26,8 @@ const html=fs.readFileSync(new URL('../dist/figurengespraech/index.html',import.
 assert.doesNotMatch(html,/id="model"|id="load"|id="unload"/);
 
 // Atomic storage substitute: verify limits under concurrent callers, no AI cost.
-let state,chain=Promise.resolve();
-const storage={transaction(fn){const task=chain.then(()=>fn({get:async()=>structuredClone(state),put:async(_,v)=>{state=structuredClone(v);},setAlarm:async()=>{}}));chain=task.catch(()=>{});return task;},deleteAll:async()=>{state=undefined;}};
+const stored=new Map();let chain=Promise.resolve();
+const storage={transaction(fn){const task=chain.then(()=>fn({get:async key=>structuredClone(stored.get(key)),put:async(key,v)=>{stored.set(key,structuredClone(v));},delete:async key=>stored.delete(key),setAlarm:async()=>{}}));chain=task.catch(()=>{});return task;}};
 const gate=new DialogueQuota({storage},{DAILY_LIMIT:'5',SESSION_LIMIT:'3',CONCURRENT_LIMIT:'2'});
 const call=(path,body)=>gate.fetch(new Request('https://quota/'+path,{method:'POST',body:JSON.stringify(body)}));
 const tokens=await Promise.all(Array.from({length:4},async()=> (await (await call('session',{ip:'same-school'})).json()).token));
@@ -38,5 +38,5 @@ for(let i=0;i<3;i++){const r=await call('reserve',{token:tokens[2]});assert.equa
 assert.equal((await call('reserve',{token:tokens[3]})).status,429);
 assert.equal((await call('reserve',{token:'unknown'})).status,401);
 assert.equal((await worker.fetch(new Request('https://api/chat',{method:'POST',headers:{Origin:'https://evil.example'}}),{ALLOWED_ORIGINS:'https://patrickfischerksa.github.io'},{})).status,403);
-await gate.alarm();assert.equal(state,undefined);
+const old=stored.get('state');old.day='2000-01-01';stored.set('state',old);await gate.alarm();assert.equal(stored.has('state'),false);
 console.log('Cloud dialog: input, role protection, bounded history, text fallback, no model loader, parallel quota and expiry passed.');

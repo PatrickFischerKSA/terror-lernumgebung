@@ -1,3 +1,4 @@
+import {passwordMatches} from './teacher-auth.mjs';
 import {PROFILES,profileFor,RELATIONS} from '../../dist/figurengespraech/profiles.js';
 import {sourceFor,sourceIssues,requirementsFor} from '../../dist/figurengespraech/text-checks.js';
 import {identityConflicts} from '../../dist/figurengespraech/generation.js';
@@ -44,6 +45,24 @@ export default {
   if(request.method==='OPTIONS')return send(new Response(null,{status:204}));
   const path=new URL(request.url).pathname;
   if(path==='/health'&&request.method==='GET')return send(json({version:VERSION,mode:'cloud-with-text-fallback'}));
+  if(path.startsWith('/teacher/')){
+   if(!env.TEACHER_CREDENTIAL)return send(json({error:'teacher-unconfigured'},503));
+   const token=(request.headers.get('Authorization')||'').replace(/^Bearer /,'');
+   if(path==='/teacher/login'&&request.method==='POST'){
+    const ip=await hash(new Date().toISOString().slice(0,10)+':'+(request.headers.get('CF-Connecting-IP')||'unknown'));
+    const allowed=await qcall(env,'login-attempt',{ip});if(!allowed.ok)return send(allowed);
+    let body;try{const raw=await request.text();if(raw.length>1024)throw Error();body=JSON.parse(raw);}catch{return send(json({error:'input'},400));}
+    if(!await passwordMatches(body.password,env.TEACHER_CREDENTIAL))return send(json({error:'login'},401));
+    return send(await qcall(env,'teacher-create',{}));
+   }
+   if(path==='/teacher/usage'&&request.method==='GET')return send(await qcall(env,'teacher-usage',{token}));
+   if(path==='/teacher/logout'&&request.method==='POST')return send(await qcall(env,'teacher-logout',{token}));
+   if(path==='/teacher/limit'&&request.method==='POST'){
+    let body;try{const raw=await request.text();if(raw.length>200)throw Error();body=JSON.parse(raw);}catch{return send(json({error:'input'},400));}
+    return send(await qcall(env,'teacher-limit',{token,limit:body.limit}));
+   }
+   return send(json({error:'route'},404));
+  }
   if(request.method!=='POST'||!['/session','/chat'].includes(path))return send(json({error:'route'},404));
   if(path==='/session'){
    const day=new Date().toISOString().slice(0,10);
@@ -85,6 +104,29 @@ export class DialogueQuota {
   const action=new URL(request.url).pathname.slice(1),body=await request.json(),now=Date.now(),day=new Date(now).toISOString().slice(0,10);
   return this.ctx.storage.transaction(async tx=>{
    let state=await tx.get('state');if(!state||state.day!==day)state={day,total:0,sessions:{},ips:{},leases:{}};
+   const config=await tx.get('config')||{};
+   const dailyLimit=config.dailyLimit??Number(this.env.DAILY_LIMIT);
+   const snapshot=()=>({day,used:state.total,limit:config.dailyLimit??Number(this.env.DAILY_LIMIT),remaining:Math.max(0,(config.dailyLimit??Number(this.env.DAILY_LIMIT))-state.total),active:Object.values(state.leases).filter(until=>until>now).length,sessionLimit:Number(this.env.SESSION_LIMIT),resetsAt:new Date(Date.parse(day+'T00:00:00Z')+86400000).toISOString(),updatedAt:config.updatedAt||null,scope:'all-classes'});
+   if(action.startsWith('teacher-')||action==='login-attempt'){
+    const auth=await tx.get('teacher-auth')||{sessions:{},attempts:{}};
+    for(const [key,expires]of Object.entries(auth.sessions))if(expires<=now)delete auth.sessions[key];
+    for(const [key,value]of Object.entries(auth.attempts))if(value.until<=now)delete auth.attempts[key];
+    let answer;
+    if(action==='login-attempt'){
+     const a=auth.attempts[body.ip]||{count:0,until:now+900000};if(a.count>=10)return json({error:'login-rate'},429);a.count++;auth.attempts[body.ip]=a;answer={ok:true};
+    }else if(action==='teacher-create'){
+     const token=crypto.randomUUID(),expires=now+8*3600000;auth.sessions[token]=expires;answer={token,expires};
+    }else{
+     if(!Object.hasOwn(auth.sessions,body.token)||auth.sessions[body.token]<=now)return json({error:'teacher-session'},401);
+     if(action==='teacher-logout'){delete auth.sessions[body.token];answer={ok:true};}
+     else if(action==='teacher-usage')answer=snapshot();
+     else if(action==='teacher-limit'){
+      if(!Number.isInteger(body.limit)||body.limit<0||body.limit>10000)return json({error:'limit-range'},400);
+      config.dailyLimit=body.limit;config.updatedAt=new Date(now).toISOString();await tx.put('config',config);answer=snapshot();
+     }else return json({error:'route'},404);
+    }
+    await tx.put('teacher-auth',auth);return json(answer);
+   }
    for(const [id,until]of Object.entries(state.leases))if(until<now)delete state.leases[id];
    let result;
    if(action==='session'){
@@ -93,7 +135,7 @@ export class DialogueQuota {
     const token=crypto.randomUUID();state.sessions[token]={count:0,minute:0,recent:0};state.ips[body.ip]=(state.ips[body.ip]||0)+1;result={token,day};
    }else if(action==='reserve'){
     const s=state.sessions[body.token];if(!s)return json({error:'session'},401);
-    if(state.total>=Number(this.env.DAILY_LIMIT)||s.count>=Number(this.env.SESSION_LIMIT))return json({error:'daily-limit'},429);
+    if(state.total>=dailyLimit||s.count>=Number(this.env.SESSION_LIMIT))return json({error:'daily-limit'},429);
     if(Object.keys(state.leases).length>=Number(this.env.CONCURRENT_LIMIT))return json({error:'busy'},429);
     if(now-s.minute>60000){s.minute=now;s.recent=0;}if(s.recent>=8)return json({error:'rate-limit'},429);
     s.recent++;s.count++;state.total++;const lease=crypto.randomUUID();state.leases[lease]=now+120000;result={lease};
@@ -102,5 +144,11 @@ export class DialogueQuota {
    await tx.put('state',state);await tx.setAlarm(Date.parse(day+'T00:00:00Z')+86400000);return json(result);
   });
  }
- async alarm(){await this.ctx.storage.deleteAll();}
+ async alarm(){
+  // Keep the teacher's configured limit across midnight and deployments.
+  await this.ctx.storage.transaction(async tx=>{
+   const state=await tx.get('state');
+   if(state&&state.day!==new Date().toISOString().slice(0,10))await tx.delete('state');
+  });
+ }
 }

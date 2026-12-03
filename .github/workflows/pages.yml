@@ -30,6 +30,8 @@ jobs:
           node tests/figurengespraech.mjs
           node tests/figurengespraech-compact.mjs
           node tests/figurengespraech-cloud.mjs
+          node tests/figure-teacher.mjs
+          node --check dist/lehrer/teacher.js
           node --check dist/feedback.js
           node --check dist/reader.js
           node --check dist/flydubai.js
