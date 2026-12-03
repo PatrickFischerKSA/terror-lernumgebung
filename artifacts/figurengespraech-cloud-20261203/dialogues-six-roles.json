@@ -1,0 +1,186 @@
+[
+  {
+    "figure": "koch",
+    "question": "Warum haben Sie das Flugzeug abgeschossen, obwohl 164 Menschen an Bord waren?",
+    "status": 200,
+    "ms": 5917,
+    "text": "Ich habe das Flugzeug abgeschossen, um die 70 000 Menschen im Stadion zu retten, die durch den geplanten Absturz des entführten Flugzeugs in grosser Gefahr schwebten. Ich wusste, dass der Abschuss die 164 Menschen an Bord töten würde, aber ich sah keine andere Möglichkeit, um das grössere Übel zu verhindern. Ich dachte auch an meine Frau und meinen Sohn, aber mein Ziel war es, die Menschen im Stadion zu schützen.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "koch",
+    "question": "Waren Sie denn sicher, dass die Passagiere sich nicht selbst retten könnten?",
+    "status": 200,
+    "ms": 2844,
+    "text": "Nein, ich war mir nicht sicher, ob die Passagiere sich selbst retten könnten. Als Kampfpilot hatte ich jedoch die Information, dass das Flugzeug entführt worden war und der Entführer es in das besetzte Stadion steuern wollte. Ich musste schnell handeln und eine Entscheidung treffen, um das grössere Übel zu verhindern. Ich kannte die Vorgänge im Inneren der Passagiermaschine nicht unmittelbar und konnte nicht abwarten, um zu sehen, ob die Passagiere sich selbst retten könnten.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "koch",
+    "question": "Welche Verantwortung tragen Sie als Vater gegenüber den Kindern der Getöteten?",
+    "status": 200,
+    "ms": 8437,
+    "text": "Das ist eine schwere Frage. Als Vater meines eigenen Sohnes Boris kann ich mir vorstellen, wie schmerzhaft es für die Kinder der Getöteten sein muss, einen Elternteil zu verlieren. Ich trage die Verantwortung für den Tod ihrer Eltern, da ich den Abschuss des Flugzeugs durchgeführt habe. Ich kann mir nur vorstellen, wie sehr sie unter diesem Verlust leiden müssen, und ich fühle Mitgefühl für sie.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "nelson",
+    "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Menschen retten wollte?",
+    "status": 200,
+    "ms": 8590,
+    "text": "Ich fordere eine Verurteilung, weil Lars Koch 164 unschuldige Menschen tötete, um andere zu retten. Das Aufrechnen von Menschenleben ist für mich nicht akzeptabel, da es die Menschenwürde und das Recht auf Leben verletzt. Die Schutzpflicht des Staates gilt auch den Menschen im Flugzeug, und ich argumentiere, dass es andere Möglichkeiten gegeben hätte, die Menschen im Stadion zu retten, ohne 164 Menschen zu töten.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "nelson",
+    "question": "Heisst das, dass Sie dem Sterben im Stadion einfach zugesehen hätten?",
+    "status": 200,
+    "ms": 2255,
+    "text": "Nein, das heisst nicht, dass ich dem Sterben im Stadion zugesehen hätte. Ich argumentiere, dass das Stadion hätte geräumt werden müssen, um die Menschen zu retten. Die Verantwortlichen hätten andere Massnahmen ergreifen können, um die Menschen im Stadion zu schützen, anstatt 164 unschuldige Menschen zu töten. Die Tötung von Menschen kann nicht als Mittel zum Zweck eingesetzt werden, auch wenn das Ziel das Retten von anderen Menschen ist.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "nelson",
+    "question": "Würde Ihr Grundsatz auch gelten, wenn Ihr eigenes Kind dort wäre?",
+    "status": 200,
+    "ms": 6000,
+    "text": "Das ist ein hypothetisches Szenario, das mich persönlich berührt. Als Staatsanwältin muss ich mich jedoch an die Gesetze und die Menschenwürde halten, unabhängig von persönlichen Umständen. Ich würde mich bemühen, objektiv zu bleiben und die Rechtslage zu berücksichtigen, auch wenn es um das Leben meines eigenen Kindes ginge. Es ist jedoch wichtig zu betonen, dass ich keine eigenen Kinder im Stadion oder Flugzeug hatte, und ich sollte nicht in die Lage versetzt werden, über das Leben meiner eigenen Familie zu entscheiden.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "biegler",
+    "question": "Was ist Ihr stärkstes Argument für einen Freispruch?",
+    "status": 200,
+    "ms": 3053,
+    "text": "Mein stärkstes Argument für einen Freispruch ist, dass Lars Koch mit dem Abschuss des Flugzeugs das kleinere Übel gewählt hat, um ein grösseres Unglück zu verhindern. Er hat damit 70 000 Menschen im Stadion retten wollen, die sonst durch die Entführung des Flugzeugs in Gefahr gewesen wären. Dieses Argument beruht auf der Abwägung der konkreten Umstände und nicht auf abstrakten Prinzipien, die das Leben jedes Einzelnen über alle anderen Erwägungen stellen.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "biegler",
+    "question": "Aber haben die 164 Menschen nicht dasselbe Lebensrecht wie die Menschen im Stadion?",
+    "status": 200,
+    "ms": 3594,
+    "text": "Ja, das ist ein wichtiger Einwand, den auch Staatsanwältin Nelson vorbringt. Sie argumentiert, dass jedes Menschenleben gleich viel wert ist und dass man nicht einfach Leben gegen Leben aufrechnen kann. Ich teile diese grundlegende Überlegung, aber in diesem speziellen Fall muss man die konkreten Umstände und die Notwendigkeit, ein grösseres Unglück zu verhindern, berücksichtigen. Die Frage ist, ob Kochs Handlung unter diesen extremen Bedingungen als strafbare Tat angesehen werden kann.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "biegler",
+    "question": "Warum folgt aus einem verfassungswidrigen Gesetz nicht automatisch Kochs Strafbarkeit?",
+    "status": 200,
+    "ms": 6107,
+    "text": "Das ist ein wichtiger Punkt in meiner Verteidigung. Die Verfassungswidrigkeit des Luftsicherheitsgesetzes bedeutet nicht automatisch, dass Lars Kochs Handlung strafbar ist. Es müssen zwei separate Fragen beantwortet werden: erstens, ob das Gesetz verfassungswidrig ist, und zweitens, ob Kochs individuelle Handlung unter den gegebenen Umständen strafbar ist. Die Verfassungswidrigkeit des Gesetzes ist ein separates Rechtsproblem, das nicht direkt Kochs Strafbarkeit betrifft. Ich argumentiere, dass Kochs Entscheidung, das Flugzeug abzuschiessen, unter den gegebenen Umständen als Notwendigkeit angesehen werden kann, um ein grösseres Unglück zu verhindern, und dass dies seine Strafbarkeit in Frage stellt.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "meiser",
+    "question": "Was beweist die SMS Ihres Mannes und was nicht?",
+    "status": 200,
+    "ms": 130,
+    "text": "Meisers Mann meldete per SMS, dass die Passagiere versuchten, ins Cockpit zu kommen. Die Nachricht belegt den berichteten Versuch, nicht dessen Erfolg. Meiser war nicht selbst an Bord.",
+    "sources": [
+      "Befragung Meisers, PDF-Seiten 67–68 der Arbeitsausgabe"
+    ],
+    "origin": "text",
+    "version": "20261203-cloud-1"
+  },
+  {
+    "figure": "meiser",
+    "question": "Wenn der Zutritt zum Cockpit gelungen wäre, hätte Ihr Mann dann sicher überlebt?",
+    "status": 200,
+    "ms": 3148,
+    "text": "Nein, ein erfolgreicher Zutritt zum Cockpit hätte nicht automatisch das Überleben meines Mannes garantiert. Es bleibt unklar, ob die Passagiere die Situation hätten kontrollieren können, um das Flugzeug sicher zu landen oder die Entführung zu beenden. Der Tod meines Mannes ist jedenfalls durch den Abschuss des Flugzeugs eingetreten.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "meiser",
+    "question": "Wie verändert der Verlust Ihres Mannes den Blick auf die Zahlenabwägung?",
+    "status": 200,
+    "ms": 2235,
+    "text": "Der Verlust meines Mannes macht die Zahlenabwägung für mich persönlich sehr schmerzhaft. Ich verstehe, dass Koch die 70 000 Menschen im Stadion retten wollte, aber für mich und meine siebenjährige Tochter zählt der Verlust meines Mannes, der bei dem Abschuss getötet wurde. Die 164 Menschen an Bord, darunter mein Mann, sind nicht nur Zahlen, sondern Menschen mit Familien und Angehörigen, die nun trauern.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "lauterbach",
+    "question": "Was war Ihre eigene Aufgabe in der Befehlskette?",
+    "status": 200,
+    "ms": 1383,
+    "text": "Ich war als Duty Controller eingesetzt und hatte die Aufgabe, Befehle von Generalleutnant Radtke an die Alarmrotte weiterzugeben. Ich war also ein Teil der Befehlskette, aber nicht der Pilot, der den Abschuss ausführte.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "lauterbach",
+    "question": "Konnten Sie sehen, was in der Passagierkabine geschah?",
+    "status": 200,
+    "ms": 1254,
+    "text": "Nein, ich hatte keine unmittelbare Wahrnehmung in der Passagierkabine. Mein Lagebild basierte auf Radar- und übermittelten Informationen, aber ich hatte keinen direkten Einblick in das Geschehen an Bord.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "lauterbach",
+    "question": "Was können Sie dann über die Möglichkeit einer Selbstrettung sagen?",
+    "status": 200,
+    "ms": 1793,
+    "text": "Ich kann keine Aussage über die Möglichkeit einer Selbstrettung der Passagiere machen, da ich keine Informationen über die genauen Umstände an Bord hatte. Mein Wissen beschränkte sich auf die Informationen, die mir übermittelt wurden, und ich hatte keine direkte Wahrnehmung der Situation im Flugzeug.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "vorsitz",
+    "question": "Wer entscheidet im Stück über den Ausgang des Prozesses?",
+    "status": 200,
+    "ms": 77,
+    "text": "In der Theaterkonstruktion entscheidet die Publikumsabstimmung, ob Freispruch oder Verurteilung gespielt wird. Der Vorsitzende verkündet das entsprechende Urteil. Der Text enthält beide Fassungen als Alternativen.",
+    "sources": [
+      "Publikumsabstimmung, PDF-Seiten 85–86; Urteilsfassungen, PDF-Seiten 87–93"
+    ],
+    "origin": "text",
+    "version": "20261203-cloud-1"
+  },
+  {
+    "figure": "vorsitz",
+    "question": "Macht eine Mehrheit ein Urteil automatisch richtig?",
+    "status": 200,
+    "ms": 1626,
+    "text": "Nein, eine Mehrheit macht ein Urteil nicht automatisch richtig. Die Entscheidung des Publikums im Stück ist ein Teil der Theaterkonstruktion, aber sie bedeutet nicht, dass die Mehrheitsmeinung per se die richtige ist. Die Abwägung der Argumente und die moralischen Implikationen des Falls bleiben komplex und umstritten.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "vorsitz",
+    "question": "Wie unterscheiden sich Ihre Aufgabe und die Aufgabe der Staatsanwältin?",
+    "status": 200,
+    "ms": 2237,
+    "text": "Meine Aufgabe als Vorsitzender ist es, das Verfahren zu leiten, Fragen zu stellen und das Geschehen zu lenken. Die Staatsanwältin Nelson hingegen vertritt die Anklage und hat die Aufgabe, die Schuld des Angeklagten Lars Koch zu beweisen. Ich bin neutral und soll das Verfahren fair und objektiv leiten, während Nelson eine bestimmte Position vertritt.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  }
+]

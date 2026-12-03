@@ -13,7 +13,7 @@ const old={notes:{alte:{text:'Meine manuelle Arbeit',route:'lektuere'}},done:['a
 assert.throws(()=>journalEntry({notes:'kaputt'},'Text'));
 assert.equal(ROUNDS.length,7);assert.ok(ROUNDS.some(r=>r.join(' ').includes('Regieanweisung')));assert.ok(ROUNDS.some(r=>r.join(' ').includes('Gegenbeleg')));
 const ext=externalPrompt(figures[0],'Beleg','Unsere identische Frage');assert.ok(ext.includes('Unsere identische Frage'));assert.ok(ext.includes('ROLLENPRÜFUNG'));assert.ok(ext.includes('unterschied')===false || ext.includes('Interpretation'));
-const js=fs.readFileSync(new URL('../dist/figurengespraech/werkstatt.js',import.meta.url),'utf8');assert.ok(!js.includes('innerHTML'));assert.ok(!js.includes('fetch('));assert.ok(js.includes('CreateWebWorkerMLCEngine'));
+const js=fs.readFileSync(new URL('../dist/figurengespraech/werkstatt.js',import.meta.url),'utf8');assert.ok(!js.includes('innerHTML'));assert.ok(!js.includes('fetch('));assert.ok(!js.includes('CreateWebWorkerMLCEngine'));assert.ok(js.includes('cloudReply'));
 console.log('Figurengespräche: 6 Rollen, begrenzter Kontext, fehlgeschlagene Antworten, Journalschutz und Moderation geprüft.');
 // Recognition stays a draft and repeated interim/final events never duplicate text.
 const nodes={question:{value:'Unsere Frage:'},'speech-status':{},mic:{},'mic-stop':{}};
@@ -68,7 +68,7 @@ const saved=[{role:'user',content:'Wer ist Boris?'},{role:'assistant',content:go
 const snapshot=JSON.stringify(saved);const next=messagesFor(f,'',saved,'Was würden Sie ihm sagen?');assert.ok(next.some(m=>m.content===goodKoch));assert.equal(JSON.stringify(saved),snapshot);
 assert.equal(messagesFor(f,'',[{role:'user',content:'Falsch'},{role:'assistant',content:'Ich bin kinderlos.',profileVersion:PROFILE_VERSION}],'Neu').length,2);
 const abort=new AbortController();abort.abort();const cancelled=fakeEngine([]);await assert.rejects(()=>generateGroundedReply({engine:cancelled,figure:f,passage:'',history:[],question:'Warum?',signal:abort.signal}),{name:'AbortError'});assert.equal(cancelled.calls.length,0);
-assert.ok(!js.includes('contextualIdentityAnswer'));assert.ok(!js.includes('identityAnswer('));assert.ok(js.includes('generateCompactReply'));
+assert.ok(!js.includes('contextualIdentityAnswer'));assert.ok(!js.includes('identityAnswer('));assert.ok(js.includes('cloudReply'));
 console.log('Freie lokale Generierung: separate Prüfung, Korrektur, blockierte Widersprüche aller sechs Figuren, keine Bausteine, geschützter Verlauf und Abbruch geprüft.');
 
 assert.equal(identityConflicts('koch','Ich weiss nicht, wie Boris später reagieren würde.').length,0);
@@ -180,7 +180,7 @@ assert.deepEqual(sourceIssues('nelson','Warum strafbar?','Die 164 Menschen wurde
 // A quality upgrade must not migrate or rewrite manually saved work on load.
 const manuallySaved={figure:'meiser',passages:{meiser:'Mein bearbeiteter Textbeleg'},chats:{meiser:[{role:'assistant',content:'Meine gespeicherte Überarbeitung',manual:true,qualityVersion:'alt'}]},notes:{vergleich:'Meine eigene Deutung'},round:2,roundNotes:{2:'Moderationsnotiz'},checks:{beleg:true},custom:{keep:'Unbekannte Zusatzdaten'}};
 let storageWrites=0;const savedContext=vm.createContext({figures,ROUNDS,KEY:"terror-figurengespraech-v1",localStorage:{getItem:()=>JSON.stringify(manuallySaved),setItem:()=>storageWrites++}});
-vm.runInContext(js.slice(js.indexOf('let state='),js.indexOf('let engine='))+';this.loadedState=state;',savedContext);
+vm.runInContext(js.slice(js.indexOf('let state='),js.indexOf('let busy='))+';this.loadedState=state;',savedContext);
 assert.equal(JSON.stringify({...savedContext.loadedState,drafts:undefined}),JSON.stringify(manuallySaved));assert.equal(Object.keys(savedContext.loadedState.drafts).length,0);assert.equal(storageWrites,0);
 assert.equal(messagesFor(figures.find(f=>f.id==='meiser'),'',manuallySaved.chats.meiser,'Neue Nachfrage').length,2);
 assert.equal(manuallySaved.chats.meiser[0].content,'Meine gespeicherte Überarbeitung');

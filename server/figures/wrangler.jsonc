@@ -1,0 +1,16 @@
+{
+  "name": "terror-figurengespraech",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-03",
+  "ai": {"binding": "AI"},
+  "durable_objects": {"bindings": [{"name":"QUOTA","class_name":"DialogueQuota"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["DialogueQuota"]}],
+  "vars": {
+    "MODEL":"@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "ALLOWED_ORIGINS":"https://patrickfischerksa.github.io,http://127.0.0.1:8775",
+    "DAILY_LIMIT":"600",
+    "SESSION_LIMIT":"30",
+    "CONCURRENT_LIMIT":"32"
+  },
+  "observability":{"enabled":false}
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "figure": "koch",
+    "question": "Warum haben Sie das Flugzeug abgeschossen, obwohl 164 Menschen an Bord waren?",
+    "status": 200,
+    "ms": 8575,
+    "text": "Ich habe das Flugzeug abgeschossen, um die 70 000 Menschen im Stadion zu retten, die durch den Anschlag des Terroristen in Gefahr waren. Ich wusste, dass der Abschuss das Leben der 164 Menschen an Bord beenden würde, aber ich sah keine andere Möglichkeit, um ein noch grösseres Unglück zu verhindern. Ich dachte an meine Frau und meinen Sohn, aber mein Ziel war es, die Menschen im Stadion zu schützen.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "koch",
+    "question": "Welche Verantwortung tragen Sie als Vater gegenüber den Kindern der Getöteten?",
+    "status": 200,
+    "ms": 2605,
+    "text": "Das ist eine schwere Frage. Als Vater meines Sohnes Boris kann ich mir vorstellen, wie schmerzhaft es für die Kinder der Getöteten sein muss, einen Elternteil zu verlieren. Ich trage die Verantwortung für den Tod ihrer Eltern, und das wiegt schwer auf meinem Gewissen. Ich kann nur hoffen, dass sie verstehen können, warum ich diese Entscheidung getroffen habe, auch wenn ich weiss, dass das niemals den Schmerz ihrer Verluste aufheben kann.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "nelson",
+    "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Menschen retten wollte?",
+    "status": 200,
+    "ms": 2104,
+    "text": "Ich fordere eine Verurteilung, weil Lars Koch 164 unschuldige Menschen getötet hat, um ein grösseres Unglück zu verhindern. Mein Argument basiert auf dem Lebensrecht und der Menschenwürde, die nicht verrechenbar sind. Die Tötung von Unschuldigen kann nicht durch die Rettung anderer gerechtfertigt werden, da dies die Grundlagen unserer Rechtsordnung untergräbt.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "nelson",
+    "question": "Heisst das, dass Sie dem Sterben im Stadion einfach zugesehen hätten?",
+    "status": 200,
+    "ms": 2182,
+    "text": "Nein, das heisst nicht, dass ich dem Sterben im Stadion zugesehen hätte. Ich argumentiere, dass das Stadion bei verfassungstreuem Verhalten hätte geräumt werden müssen, um die Menschen zu retten. Die Verantwortung liegt auch bei denen, die nicht gehandelt haben, um das Stadion zu evakuieren. Die Tötung der 164 Menschen im Flugzeug war nicht die einzige Lösung.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  },
+  {
+    "figure": "nelson",
+    "question": "Würde Ihr Grundsatz auch gelten, wenn Ihr eigenes Kind dort wäre?",
+    "status": 200,
+    "ms": 3808,
+    "text": "Das ist ein schwieriges Gedankenexperiment. Als Staatsanwältin muss ich mich an die Gesetze und die Menschenwürde halten, unabhängig von persönlichen Umständen. Ich darf nicht zulassen, dass persönliche Interessen die Rechtsordnung untergraben. Die Frage bleibt jedoch, ob ich in einer solchen Situation emotional in der Lage wäre, konsequent zu handeln.",
+    "origin": "cloud",
+    "version": "20261203-cloud-1",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+  }
+]

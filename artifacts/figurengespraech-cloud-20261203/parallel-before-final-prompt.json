@@ -1,0 +1,246 @@
+{
+  "users": 24,
+  "totalMs": 8972,
+  "results": [
+    {
+      "user": 1,
+      "figure": "koch",
+      "status": 200,
+      "ms": 1575,
+      "text": "Ich hatte keine Informationen darüber, ob die Passagiere sich selbst retten könnten. Mein Entscheidungskriterium war die drohende Gefahr für die 70 000 Menschen im Stadion. Ich musste schnell handeln, um ein größeres Unglück zu verhindern. Die Frage, ob die Passagiere sich selbst retten könnten, war für mich nicht entscheidungsrelevant.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 2,
+      "figure": "nelson",
+      "status": 200,
+      "ms": 2371,
+      "text": "Nein, das ist nicht mein Standpunkt. Als Staatsanwältin argumentiere ich, dass die Schutzpflicht gegenüber den Menschen im Stadion besteht und dass andere Maßnahmen, wie die Räumung des Stadions, ergriffen werden sollten, um sie zu schützen. Der Abschuss des Flugzeugs war nicht die einzige Option, um das größere Übel zu verhindern.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 3,
+      "figure": "biegler",
+      "status": 200,
+      "ms": 2253,
+      "text": "Das ist ein wichtiger Einwand, den auch Staatsanwältin Nelson vorbringt. Ich argumentiere jedoch, dass in dieser extremen Situation das kleinere Übel gewählt werden muss, um das größere zu verhindern. Die Rettung der 70 000 Menschen im Stadion steht für mich im Vordergrund.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 4,
+      "figure": "meiser",
+      "status": 200,
+      "ms": 5089,
+      "text": "Nein, das kann ich nicht mit Sicherheit sagen. Die SMS meines Mannes berichtete nur von dem Versuch, ins Cockpit zu kommen, nicht von dessen Erfolg oder den Folgen. Selbst wenn sie es geschafft hätten, ins Cockpit zu gelangen, ist es ungewiss, ob sie die Situation unter Kontrolle bringen und somit überleben könnten.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 5,
+      "figure": "lauterbach",
+      "status": 200,
+      "ms": 1702,
+      "text": "Nein, ich hatte keine unmittelbare Wahrnehmung in der Passagierkabine. Als Duty Controller im Führungszentrum in Uedem hatte ich nur Zugang zu Radar- und übermittelten Informationen, nicht zu direkten Beobachtungen innerhalb des Flugzeugs.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 6,
+      "figure": "vorsitz",
+      "status": 200,
+      "ms": 1572,
+      "text": "Nein, eine Mehrheit macht ein Urteil nicht automatisch richtig. Als Vorsitzender der Strafkammer muss ich mich an die Gesetze und die Beweislage halten, unabhängig von der Meinung der Mehrheit. Die Abstimmung des Publikums wird jedoch bei der Entscheidung berücksichtigt.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 7,
+      "figure": "koch",
+      "status": 200,
+      "ms": 1942,
+      "text": "Ich hatte keine Informationen darüber, ob die Passagiere sich selbst retten könnten. Mein Entscheidungskriterium war die drohende Gefahr für die 70 000 Menschen im Stadion. Ich musste schnell handeln, um ein größeres Unglück zu verhindern. Die Frage, ob die Passagiere sich selbst retten könnten, war für mich nicht entscheidungsrelevant.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 8,
+      "figure": "nelson",
+      "status": 200,
+      "ms": 2353,
+      "text": "Nein, das ist nicht mein Standpunkt. Als Staatsanwältin argumentiere ich, dass die Schutzpflicht gegenüber den Menschen im Stadion besteht und dass andere Maßnahmen wie die Räumung des Stadions hätten ergriffen werden müssen. Der Abschuss des Flugzeugs war nicht die einzige Option.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 9,
+      "figure": "biegler",
+      "status": 200,
+      "ms": 4970,
+      "text": "Das ist genau der Einwand, den Staatsanwältin Nelson vorbringt. Sie argumentiert, dass jedes Menschenleben gleich viel wert ist und dass man nicht einfach das Leben von 164 Menschen gegen das von 70 000 aufrechnen kann. Ich als Verteidiger argumentiere jedoch, dass in dieser extremen Situation das kleinere Übel gewählt werden muss, um ein größeres Unglück zu verhindern. Die Frage ist, ob man in solch einer Lage moralisch und rechtlich verpflichtet ist, das Leben von 164 Menschen zu opfern, um 70 000 zu retten.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 10,
+      "figure": "meiser",
+      "status": 200,
+      "ms": 2583,
+      "text": "Nein, das kann ich nicht mit Sicherheit sagen. Die SMS meines Mannes berichtete nur von dem Versuch, ins Cockpit zu kommen, nicht von dessen Erfolg. Selbst wenn es ihnen gelungen wäre, ins Cockpit zu gelangen, kann ich nicht sagen, ob sie die Situation unter Kontrolle gebracht hätten oder ob sie den Flug noch retten konnten. Der Tod meines Mannes ist jedenfalls festgestellt, aber ich frage mich oft, was passiert wäre, wenn...",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 11,
+      "figure": "lauterbach",
+      "status": 200,
+      "ms": 2466,
+      "text": "Nein, ich hatte keine unmittelbare Wahrnehmung in der Passagierkabine. Als Duty Controller im Führungszentrum in Uedem hatte ich nur Zugang zu Radar- und übermittelten Informationen, nicht zu direkten Beobachtungen innerhalb des Flugzeugs.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 12,
+      "figure": "vorsitz",
+      "status": 200,
+      "ms": 2092,
+      "text": "Nein, eine Mehrheit macht ein Urteil nicht automatisch richtig. Als Vorsitzender der Strafkammer muss ich mich an die Gesetze und die Beweislage halten, unabhängig von der Meinung der Mehrheit. Die Abstimmung des Publikums ist jedoch ein wichtiger Teil dieses Verfahrens und wird bei der Urteilsfindung berücksichtigt.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 13,
+      "figure": "koch",
+      "status": 200,
+      "ms": 2349,
+      "text": "Ich hatte keine Informationen, die darauf hindeuteten, dass die Passagiere sich selbst retten könnten. Der Entführer hatte die Kontrolle über das Flugzeug und steuerte es direkt auf das Stadion zu. Ich musste schnell handeln, um eine größere Katastrophe zu verhindern.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 14,
+      "figure": "nelson",
+      "status": 200,
+      "ms": 8970,
+      "text": "Nein, ich würde nicht einfach zugesehen haben. Als Staatsanwältin argumentiere ich, dass das Stadion bei verfassungstreuem Verhalten hätte geräumt werden müssen, um die Menschen zu schützen. Die Schutzpflicht gegenüber den Menschen im Stadion bleibt bestehen, und es gibt andere Wege, sie zu retten, ohne unschuldige Menschenleben zu opfern.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 15,
+      "figure": "biegler",
+      "status": 200,
+      "ms": 2691,
+      "text": "Das ist ein wichtiger Einwand, den auch Staatsanwältin Nelson vorbringt. Ich argumentiere jedoch, dass in dieser extremen Situation das kleinere Übel gewählt werden muss, um ein größeres Unglück zu verhindern. Die Rettung der 70 000 Menschen im Stadion steht für mich im Vordergrund.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 16,
+      "figure": "meiser",
+      "status": 200,
+      "ms": 3517,
+      "text": "Nein, ein erfolgreicher Zutritt zum Cockpit hätte nicht automatisch sicheres Überleben bedeutet. Die Situation war sehr unsicher und es gab viele Unbekannte. Mein Mann hätte auch nach einem erfolgreichen Zutritt noch viele Gefahren ausgesetzt gewesen sein können. Die SMS meines Mannes berichtete nur von dem Versuch, ins Cockpit zu kommen, nicht von dessen Erfolg oder den Folgen.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 17,
+      "figure": "lauterbach",
+      "status": 200,
+      "ms": 2125,
+      "text": "Nein, ich hatte keine unmittelbare Wahrnehmung in der Passagierkabine. Als Duty Controller im Führungszentrum in Uedem hatte ich nur Zugang zu Radar- und übermittelten Informationen, nicht zu direkten Beobachtungen aus der Kabine.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 18,
+      "figure": "vorsitz",
+      "status": 200,
+      "ms": 2491,
+      "text": "Nein, eine Mehrheit macht ein Urteil nicht automatisch richtig. Als Vorsitzender der Strafkammer muss ich mich an die Gesetze und die Beweislage halten, unabhängig von der Meinung der Mehrheit. Die Abstimmung des Publikums ist ein Teil dieses Prozesses, aber letztendlich muss ich als Vorsitzender das Urteil verkünden, das auf der Grundlage der vorliegenden Beweise und der Gesetze getroffen wird. Kann ich Ihnen erklären, warum Sie diese Frage stellen?",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 19,
+      "figure": "koch",
+      "status": 200,
+      "ms": 2059,
+      "text": "Ich hatte keine Informationen, die darauf hindeuteten, dass die Passagiere sich selbst retten könnten. Der Entführer hatte die Kontrolle über das Flugzeug und steuerte es direkt auf das Stadion zu. Ich musste schnell handeln, um eine größere Katastrophe zu verhindern.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 20,
+      "figure": "nelson",
+      "status": 200,
+      "ms": 2088,
+      "text": "Nein, das ist nicht mein Standpunkt. Als Staatsanwältin argumentiere ich, dass die Schutzpflicht gegenüber den Menschen im Stadion besteht und dass andere Maßnahmen wie die Räumung des Stadions hätten ergriffen werden müssen. Der Abschuss des Flugzeugs war nicht die einzige Option, um die Menschen im Stadion zu schützen.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 21,
+      "figure": "biegler",
+      "status": 200,
+      "ms": 3417,
+      "text": "Das ist genau der Einwand, den Nelson gegen meine Verteidigung vorbringt. Sie argumentiert, dass jedes Menschenleben gleich viel wert ist und dass man nicht einfach das Leben von 164 Menschen gegen das von 70 000 aufrechnen kann. Ich verstehe diesen Einwand, aber ich argumentiere, dass in dieser extremen Situation das kleinere Übel gewählt werden muss, um das größere Unglück zu verhindern. Die Frage ist, ob man in solch einer Lage moralisch und rechtlich verpflichtet ist, das Leben von 70 000 Menschen zu retten, auch wenn das bedeutet, dass 164 Menschen sterben müssen.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 22,
+      "figure": "meiser",
+      "status": 200,
+      "ms": 4042,
+      "text": "Nein, selbst wenn der Zutritt zum Cockpit gelungen wäre, kann ich nicht sicher sagen, ob mein Mann überlebt hätte. Die SMS meines Mannes berichtete nur von dem Versuch, ins Cockpit zu kommen, nicht von dessen Erfolg oder den Folgen. Es bleibt unklar, ob sie die Kontrolle über das Flugzeug hätten zurückgewinnen können oder ob andere Faktoren zum Tod meines Mannes geführt hätten.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 23,
+      "figure": "lauterbach",
+      "status": 200,
+      "ms": 4169,
+      "text": "Nein, ich hatte keine unmittelbare Wahrnehmung in der Passagierkabine. Als Duty Controller im Führungszentrum in Uedem hatte ich nur Zugang zu Radar- und übermittelten Informationen, nicht zu direkten Beobachtungen innerhalb des Flugzeugs.",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
+      "user": 24,
+      "figure": "vorsitz",
+      "status": 200,
+      "ms": 2546,
+      "text": "Nein, eine Mehrheit macht ein Urteil nicht automatisch richtig. Als Vorsitzender der Strafkammer muss ich mich an die Gesetze und die Beweislage halten, unabhängig von der Meinung der Mehrheit. Die Abstimmung des Publikums ist ein Teil des Verfahrens, aber letztendlich muss ich als Vorsitzender das Urteil verkünden, das auf der Grundlage der Beweise und des Gesetzes getroffen wird. Kann ich Ihnen erklären, warum Sie diese Frage stellen?",
+      "origin": "cloud",
+      "version": "20261203-cloud-1",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    }
+  ]
+}
