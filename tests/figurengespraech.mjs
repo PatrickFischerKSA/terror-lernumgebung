@@ -19,7 +19,7 @@ console.log('Figurengespräche: 6 Rollen, begrenzter Kontext, fehlgeschlagene An
 const nodes={question:{value:'Unsere Frage:'},'speech-status':{},mic:{},'mic-stop':{}};
 let currentRecognizer;
 class FakeSpeech { constructor(){currentRecognizer=this;} start(){this.onstart();} stop(){this.onend();} abort(){this.onend();} }
-const speechContext=vm.createContext({SpeechRecognition:FakeSpeech,recognition:null,listening:false,speechVersion:0,busy:false,loading:false,controls:()=>{},$:id=>nodes[id]});
+const speechContext=vm.createContext({state:{drafts:{},figure:"koch"},save:()=>{},SpeechRecognition:FakeSpeech,recognition:null,listening:false,speechVersion:0,busy:false,loading:false,controls:()=>{},$:id=>nodes[id]});
 const speechCode=js.slice(js.indexOf('function endSpeech('),js.indexOf("window.addEventListener('pagehide'"));vm.runInContext(speechCode,speechContext);
 nodes.mic.onclick();assert.equal(currentRecognizer.lang,'de-CH');assert.equal(speechContext.listening,true);
 const interim=Object.assign([{transcript:'Warum'}],{isFinal:false});const final=Object.assign([{transcript:'Warum handelten Sie?'}],{isFinal:true});
@@ -68,7 +68,7 @@ const saved=[{role:'user',content:'Wer ist Boris?'},{role:'assistant',content:go
 const snapshot=JSON.stringify(saved);const next=messagesFor(f,'',saved,'Was würden Sie ihm sagen?');assert.ok(next.some(m=>m.content===goodKoch));assert.equal(JSON.stringify(saved),snapshot);
 assert.equal(messagesFor(f,'',[{role:'user',content:'Falsch'},{role:'assistant',content:'Ich bin kinderlos.',profileVersion:PROFILE_VERSION}],'Neu').length,2);
 const abort=new AbortController();abort.abort();const cancelled=fakeEngine([]);await assert.rejects(()=>generateGroundedReply({engine:cancelled,figure:f,passage:'',history:[],question:'Warum?',signal:abort.signal}),{name:'AbortError'});assert.equal(cancelled.calls.length,0);
-assert.ok(!js.includes('contextualIdentityAnswer'));assert.ok(!js.includes('identityAnswer('));assert.ok(js.includes('generateGroundedReply'));
+assert.ok(!js.includes('contextualIdentityAnswer'));assert.ok(!js.includes('identityAnswer('));assert.ok(js.includes('generateCompactReply'));
 console.log('Freie lokale Generierung: separate Prüfung, Korrektur, blockierte Widersprüche aller sechs Figuren, keine Bausteine, geschützter Verlauf und Abbruch geprüft.');
 
 assert.equal(identityConflicts('koch','Ich weiss nicht, wie Boris später reagieren würde.').length,0);
@@ -181,7 +181,7 @@ assert.deepEqual(sourceIssues('nelson','Warum strafbar?','Die 164 Menschen wurde
 const manuallySaved={figure:'meiser',passages:{meiser:'Mein bearbeiteter Textbeleg'},chats:{meiser:[{role:'assistant',content:'Meine gespeicherte Überarbeitung',manual:true,qualityVersion:'alt'}]},notes:{vergleich:'Meine eigene Deutung'},round:2,roundNotes:{2:'Moderationsnotiz'},checks:{beleg:true},custom:{keep:'Unbekannte Zusatzdaten'}};
 let storageWrites=0;const savedContext=vm.createContext({figures,ROUNDS,KEY:"terror-figurengespraech-v1",localStorage:{getItem:()=>JSON.stringify(manuallySaved),setItem:()=>storageWrites++}});
 vm.runInContext(js.slice(js.indexOf('let state='),js.indexOf('let engine='))+';this.loadedState=state;',savedContext);
-assert.equal(JSON.stringify(savedContext.loadedState),JSON.stringify(manuallySaved));assert.equal(storageWrites,0);
+assert.equal(JSON.stringify({...savedContext.loadedState,drafts:undefined}),JSON.stringify(manuallySaved));assert.equal(Object.keys(savedContext.loadedState.drafts).length,0);assert.equal(storageWrites,0);
 assert.equal(messagesFor(figures.find(f=>f.id==='meiser'),'',manuallySaved.chats.meiser,'Neue Nachfrage').length,2);
 assert.equal(manuallySaved.chats.meiser[0].content,'Meine gespeicherte Überarbeitung');
 console.log('Gespeicherte Änderungen: Textbelege, manuelle Chattexte, Notizen, Diskussionsnotizen, Prüfhäkchen und Zusatzdaten bleiben beim Laden vollständig erhalten.');

@@ -28,6 +28,7 @@ jobs:
           node --check dist/figurengespraech/werkstatt.js
           node --check dist/figurengespraech/engine-worker.js
           node tests/figurengespraech.mjs
+          node tests/figurengespraech-compact.mjs
           node --check dist/feedback.js
           node --check dist/reader.js
           node --check dist/flydubai.js
