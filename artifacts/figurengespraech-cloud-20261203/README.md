@@ -38,3 +38,9 @@ Die Netzwerk- und Kontingentfehler im Browser sind absichtlich simuliert; die KI
 600 reservierte Anfragen je UTC-Tag insgesamt, 30 je Sitzung, acht pro Minute, 32 gleichzeitig. Kein unbegrenzter Wiederholungsmechanismus. Der Server speichert Zähler und befristete Sitzungskennungen, keine Gesprächsprotokolle; Anwendungslogging ist deaktiviert. Die Grenzen sind keine Zusage kostenloser Nutzung. Weitere Details: `server/figures/README.md`.
 
 Die Tests unter `tests/figurengespraech-cloud.mjs` prüfen die neue Architektur. Historische Tests der lokalen Generation bleiben Regressionstests alter Hilfsfunktionen; ihre Namen und Konsolenausgaben beschreiben keine aktive lokale Modellgenerierung.
+
+## Öffentliche Seite nach der Freigabe
+
+GitHub Pages veröffentlichte Commit `476307f9839b841d650979651cda952f15ec26cb`; Workflow `47161302343` erfolgreich. Danach wurde die öffentliche Schülerseite in Chrome ohne WebGPU geprüft: Kochs Faktenfrage blieb eine lokale Quellenantwort; Nelson und Biegler antworteten tatsächlich über Cloudflare nach 3,496 bzw. 2,093 Sekunden. Keine Modell- oder WASM-Anfragen und keine JavaScript-Fehler. Vollständiges Protokoll: `published-final.json`.
+
+Endgültiger Cloudflare-Worker: Version `49d3d52d-680f-454e-ad6a-fe4bc5b750ab`. Die Seite kann direkt unter `https://patrickfischerksa.github.io/terror-lernumgebung/figurengespraech/?v=20261203-cloud1` geöffnet werden.

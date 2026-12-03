@@ -1,0 +1,24 @@
+{
+  "answers": [
+    {
+      "figure": "koch",
+      "question": "Wie heisst Ihr Sohn und wie alt ist er?",
+      "text": "Textbefund · ohne KI · Lars Koch\nJa, ich bin verheiratet und habe einen Sohn: Boris. Er ist im Stück zwei Jahre alt. Ich habe keine unehelichen Kinder. Bei der Entscheidung habe ich an meine Frau und meinen Sohn gedacht. Den Namen meiner Frau nennt die hier hinterlegte Textgrundlage nicht.\n\nFundstelle: Personalien, PDF-Seite 10; Verhandlung, PDF-Seiten 9, 11–15 und 48",
+      "ms": 956
+    },
+    {
+      "figure": "nelson",
+      "question": "Warum fordern Sie eine Verurteilung, obwohl Koch Menschen retten wollte?",
+      "text": "KI-Rollenspiel · Cloudflare · Staatsanwältin Nelson\nIch fordere eine Verurteilung, weil Lars Koch 164 unschuldige Menschen getötet hat, um ein grösseres Unglück zu verhindern. Mein Argument basiert auf dem Lebensrecht und der Menschenwürde, die nicht verrechenbar sind. Die Tötung von Unschuldigen kann nicht gerechtfertigt werden, nur weil ein grösseres Übel verhindert werden sollte. Die Schutzpflicht des Staates gilt auch den Menschen im Flugzeug, und ihre Tötung ist nicht durch die Notwendigkeit, andere zu retten, gerechtfertigt.",
+      "ms": 3496
+    },
+    {
+      "figure": "biegler",
+      "question": "Wie beantworten Sie Nelsons Einwand, dass jedes Leben gleich viel wert ist?",
+      "text": "KI-Rollenspiel · Cloudflare · Rechtsanwalt Biegler\nIch argumentiere, dass die Situation eine Notwendigkeit erfordert, zwischen verschiedenen Übeln abzuwägen, und dass die Rettung von 70 000 Menschen im Stadion ein grösseres Gewicht hat als der Tod der 164 Menschen im Flugzeug. Ich sehe den Abschuss als das kleinere Übel an, um ein noch grösseres Unglück zu verhindern.",
+      "ms": 2093
+    }
+  ],
+  "noModelDownload": true,
+  "passed": true
+}
