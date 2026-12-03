@@ -9,3 +9,5 @@ Tests: falsches Passwort, Zugriff ohne Anmeldung, Schüler-Sitzung gegen Lehrer-
 Zusätzlich automatisiert: ungültige Limits, Pause bei 0, unveränderter Verbrauch nach Limitänderung, persistente Einstellung nach Tageswechsel und Anmelderatenbegrenzung. Der Tageswechsel wird im Speichertest simuliert, nicht durch eine Wartezeit bis Mitternacht.
 
 Das Limit wurde beim Live-Test kurz von 600 auf 601 erhöht und anschliessend wieder auf 600 gesetzt. Es wurde kein Verbrauch gelöscht. Änderungen gelten sofort und für kommende Tage. Null verbleibende Anfragen unterbrechen die Textalternative nicht.
+
+Öffentliche Seite nach erfolgreichem GitHub-Pages-Lauf `47162924757` ebenfalls geprüft. Alle beschriebenen Browserprüfungen bestanden; Limit danach wieder 600. Der abschliessende echte Aufruf erhöhte den Zähler von 116 auf 117, verbleibend 483. Diese Werte sind eine Momentaufnahme; die Oberfläche liest den aktuellen Stand. Ergebnis: `published-ui.json`.

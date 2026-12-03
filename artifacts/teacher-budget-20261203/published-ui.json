@@ -1,0 +1,27 @@
+{
+  "before": {
+    "day": "2026-12-03",
+    "used": 116,
+    "limit": 600,
+    "remaining": 484,
+    "active": 0,
+    "sessionLimit": 30,
+    "resetsAt": "2026-12-04T00:00:00.000Z",
+    "updatedAt": "2026-12-03T17:28:18.742Z",
+    "scope": "all-classes"
+  },
+  "realAnswer": "Nein, eine Mehrheit macht ein Urteil nicht automatisch richtig. Als Vorsitzender der Strafkammer muss ich mich an die Gesetze und die Beweislage halten, unabhängig von der Meinung der Mehrheit. Die Abstimmung im Publikum kann den Prozessausgang beeinflussen, aber ich muss sicherstellen, dass das Urteil auf einer sorgfältigen Abwägung der Fakten und des Rechts basiert.",
+  "after": {
+    "day": "2026-12-03",
+    "used": 117,
+    "limit": 600,
+    "remaining": 483,
+    "active": 0,
+    "sessionLimit": 30,
+    "resetsAt": "2026-12-04T00:00:00.000Z",
+    "updatedAt": "2026-12-03T17:31:07.852Z",
+    "scope": "all-classes"
+  },
+  "passed": true,
+  "errors": []
+}
